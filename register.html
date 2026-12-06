@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | ATX Austin Texas | Artist Registration</title>
+<meta name="description" content="Artist registration for ATX Austin Texas, March 2027, SXSW week, Austin, Texas. Send your artist name, music link, and stage interest.">
+<link rel="canonical" href="https://www.atxaustintexas.com/register.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ATX Austin Texas">
+<meta property="og:title" content="Register | ATX Austin Texas | Artist Registration">
+<meta property="og:description" content="Artist registration for ATX Austin Texas, March 2027, SXSW week, Austin, Texas. Send your artist name, music link, and stage interest.">
+<meta property="og:url" content="https://www.atxaustintexas.com/register.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="index.html">ATX <span>Austin Texas</span></a><div class="navlinks"><a href="index.html">Home</a><a href="2026.html">2026</a><a href="2025.html">2025</a><a href="2024.html">2024</a><a href="2023.html">2023</a><a href="register.html" class="active">Register</a></div><a class="nbtn" href="register.html">Register</a></div></nav>
+<header class="hero"><div class="wrap">
+<p class="kicker">March 2027 &middot; SXSW Week &middot; Austin, Texas</p>
+<h1>Artist Registration</h1>
+<p class="lede">Register to perform on an ATX Austin Texas stage. Send your details and music link through the form below, and we will be in touch about stage interest and set options.</p>
+</div></header>
+<section><div class="wrap"><div class="formwrap">
+<form id="atx-register-form" action="https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682" method="POST">
+<input type="hidden" name="_subject" value="ATX Austin Texas Artist Registration">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<label for="artist-name">Artist Name</label>
+<input type="text" id="artist-name" name="Artist Name" required>
+<label for="email">Email</label>
+<input type="email" id="email" name="Email" required>
+<label for="instagram">Instagram</label>
+<input type="text" id="instagram" name="Instagram" placeholder="@yourhandle" required>
+<label for="stage-interest">Stage Interest</label>
+<select id="stage-interest" name="Stage Interest" required>
+<option value="" selected>Select a stage</option>
+<option>The We Outside Stage</option>
+<option>Sound Lynk Music Stage</option>
+<option>New Rhyme Cinema Stage</option>
+<option>Jack On The Block</option>
+<option>Scumbag Season Stage</option>
+<option>Makin It Compound</option>
+<option>House Of Waffles Stage</option>
+<option>Collision Course Concert Series</option>
+<option>Beats And Lyrics Music Showcase</option>
+<option>Hip-Hop Cypher</option>
+<option>Any Stage</option>
+<option>Other</option>
+</select>
+<label for="set-length">Set Length</label>
+<select id="set-length" name="Set Length" required>
+<option value="" selected>Select a set length</option>
+<option>1 Song Set</option>
+<option>2 Songs Set</option>
+<option>3 Songs Set</option>
+<option>Headliner Set</option>
+</select>
+<label for="music-link">Music Link</label>
+<input type="url" id="music-link" name="Music Link" placeholder="https://..." required>
+<label for="message">Message</label>
+<textarea id="message" name="Message" placeholder="Tell us about your sound, your city, and where you have performed."></textarea>
+<button class="btn" type="submit">Submit Registration</button>
+<p class="form-status" id="form-status" role="status"></p>
+</form>
+</div>
+<p style="text-align:center;margin-top:22px;color:var(--muted)">Questions? Email <a href="mailto:info@atxaustintexas.com">info@atxaustintexas.com</a> or DM <a href="https://www.instagram.com/atxaustintexas">@atxaustintexas</a> on Instagram.</p>
+</div></section>
+<script>
+document.getElementById('atx-register-form').addEventListener('submit', function (event) {
+  event.preventDefault();
+  var form = event.target;
+  var status = document.getElementById('form-status');
+  var button = form.querySelector('button[type="submit"]');
+  button.disabled = true;
+  button.textContent = 'Sending...';
+  fetch(form.action, {
+    method: 'POST',
+    body: new FormData(form),
+    headers: { 'Accept': 'application/json' }
+  }).then(function (response) {
+    if (response.ok) {
+      form.reset();
+      status.textContent = 'Thank you. Your registration was received. We will be in touch soon.';
+      status.className = 'form-status success';
+    } else {
+      status.textContent = 'Something went wrong. Please try again or email info@atxaustintexas.com.';
+      status.className = 'form-status error';
+    }
+  }).catch(function () {
+    status.textContent = 'Something went wrong. Please try again or email info@atxaustintexas.com.';
+    status.className = 'form-status error';
+  }).finally(function () {
+    button.disabled = false;
+    button.textContent = 'Submit Registration';
+  });
+});
+</script>
+<footer><div class="wrap">
+<p class="tagline">ATX Austin Texas</p>
+<p>Built for the next headliners. Independent artists and shows, live in Austin, Texas during SXSW week.</p>
+<p><a href="https://www.instagram.com/atxaustintexas">@atxaustintexas</a> on Instagram &middot; <a href="mailto:info@atxaustintexas.com">info@atxaustintexas.com</a></p>
+<p class="fine">&copy; 2026 ATX Austin Texas. All rights reserved.</p>
+</div></footer>
+</body>
+</html>
