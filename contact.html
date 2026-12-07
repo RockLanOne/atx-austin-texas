@@ -58,11 +58,20 @@ document.getElementById('atx-contact-form').addEventListener('submit', function 
   var button = form.querySelector('button[type="submit"]');
   button.disabled = true;
   button.textContent = 'Sending...';
-  fetch(form.action, {
-    method: 'POST',
-    body: new FormData(form),
-    headers: { 'Accept': 'application/json' }
-  }).then(function (response) {
+  var data = new FormData(form);
+  function postTo(url) {
+    return fetch(url, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    }).then(function (response) {
+      if (!response.ok) { throw new Error('send failed'); }
+      return response;
+    });
+  }
+  postTo('https://rocklan-forms.rocklanone.workers.dev/')
+    .catch(function () { return postTo(form.action); })
+    .then(function (response) {
     if (response.ok) {
       form.reset();
       status.textContent = 'Thank you. Your message was received. We will be in touch soon.';
