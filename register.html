@@ -56,6 +56,14 @@
 <label><input type="checkbox" name="Days In Austin" value="Saturday, March 20"> Saturday, March 20</label>
 <label><input type="checkbox" name="Days In Austin" value="Sunday, March 21"> Sunday, March 21</label>
 </div>
+<label>Genre</label>
+<div class="days">
+<label><input type="checkbox" name="Genre" value="Hip-Hop"> Hip-Hop</label>
+<label><input type="checkbox" name="Genre" value="R&amp;B"> R&amp;B</label>
+<label><input type="checkbox" name="Genre" value="Pop"> Pop</label>
+<label><input type="checkbox" name="Genre" value="Rock"> Rock</label>
+<label><input type="checkbox" name="Genre" value="Indie"> Indie</label>
+</div>
 <label for="current-song">Current Song / Project</label>
 <input type="text" id="current-song" name="Current Song / Project" required>
 <label for="music-link">Music Link</label>
@@ -76,6 +84,11 @@ document.getElementById('atx-register-form').addEventListener('submit', function
   var button = form.querySelector('button[type="submit"]');
   if (!form.querySelector('input[name="Days In Austin"]:checked')) {
     status.textContent = 'Please select at least one day that you will be in Austin.';
+    status.className = 'form-status error';
+    return;
+  }
+  if (!form.querySelector('input[name="Genre"]:checked')) {
+    status.textContent = 'Please select at least one genre.';
     status.className = 'form-status error';
     return;
   }
