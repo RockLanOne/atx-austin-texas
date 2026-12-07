@@ -58,11 +58,11 @@
 </div>
 <label>Genre</label>
 <div class="days">
-<label><input type="checkbox" name="Genre" value="Hip-Hop"> Hip-Hop</label>
-<label><input type="checkbox" name="Genre" value="R&amp;B"> R&amp;B</label>
-<label><input type="checkbox" name="Genre" value="Pop"> Pop</label>
-<label><input type="checkbox" name="Genre" value="Rock"> Rock</label>
-<label><input type="checkbox" name="Genre" value="Indie"> Indie</label>
+<label><input type="radio" name="Genre" value="Hip-Hop" required> Hip-Hop</label>
+<label><input type="radio" name="Genre" value="R&amp;B"> R&amp;B</label>
+<label><input type="radio" name="Genre" value="Pop"> Pop</label>
+<label><input type="radio" name="Genre" value="Rock"> Rock</label>
+<label><input type="radio" name="Genre" value="Indie"> Indie</label>
 </div>
 <label for="current-song">Current Song / Project</label>
 <input type="text" id="current-song" name="Current Song / Project" required>
@@ -74,7 +74,6 @@
 <p class="form-status" id="form-status" role="status"></p>
 </form>
 </div>
-<p style="text-align:center;margin-top:22px;color:var(--muted)">Questions? DM <a href="https://www.instagram.com/atxaustintexas">@atxaustintexas</a> on Instagram.</p>
 </div></section>
 <script>
 document.getElementById('atx-register-form').addEventListener('submit', function (event) {
@@ -88,7 +87,7 @@ document.getElementById('atx-register-form').addEventListener('submit', function
     return;
   }
   if (!form.querySelector('input[name="Genre"]:checked')) {
-    status.textContent = 'Please select at least one genre.';
+    status.textContent = 'Please select a genre.';
     status.className = 'form-status error';
     return;
   }
