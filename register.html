@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Register | ATX Austin Texas | Artist Registration</title>
+<title>Register | ATX Austin Texas | Artist Pre-Registration</title>
 <meta name="description" content="Artist registration for ATX Austin Texas, March 2027, SXSW week, Austin, Texas. Send your artist name, music link, and stage interest.">
 <link rel="canonical" href="https://www.atxaustintexas.com/register.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ATX Austin Texas">
-<meta property="og:title" content="Register | ATX Austin Texas | Artist Registration">
+<meta property="og:title" content="Register | ATX Austin Texas | Artist Pre-Registration">
 <meta property="og:description" content="Artist registration for ATX Austin Texas, March 2027, SXSW week, Austin, Texas. Send your artist name, music link, and stage interest.">
 <meta property="og:url" content="https://www.atxaustintexas.com/register.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,53 +28,45 @@
 <nav><div class="wrap"><a class="brand" href="index.html">ATX <span>Austin Texas</span></a><div class="navlinks"><a href="index.html">Home</a><a href="2026.html">2026</a><a href="2025.html">2025</a><a href="2024.html">2024</a><a href="register.html" class="active">Register</a></div><a class="nbtn" href="register.html">Register</a></div></nav>
 <header class="hero"><div class="wrap">
 <p class="kicker">March 2027 &middot; SXSW Week &middot; Austin, Texas</p>
-<h1>Artist Registration</h1>
-<p class="lede">Register to perform on an ATX Austin Texas stage. Send your details and music link through the form below, and we will be in touch about stage interest and set options.</p>
+<h1>Artist Pre-Registration</h1>
+<p class="lede">Pre-register to perform on an ATX Austin Texas stage during SXSW week, March 2027. Send your details and your current song or project through the form below, and we will be in touch about stage interest and set options.</p>
 </div></header>
 <section><div class="wrap"><div class="formwrap">
 <form id="atx-register-form" action="https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682" method="POST">
-<input type="hidden" name="_subject" value="ATX Austin Texas Artist Registration">
+<input type="hidden" name="_subject" value="ATX Austin Texas Artist Pre-Registration">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
 <label for="artist-name">Artist Name</label>
 <input type="text" id="artist-name" name="Artist Name" required>
 <label for="email">Email</label>
 <input type="email" id="email" name="Email" required>
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="Phone Number" required>
+<label for="city-state">City / State</label>
+<input type="text" id="city-state" name="City / State" required>
 <label for="instagram">Instagram</label>
 <input type="text" id="instagram" name="Instagram" placeholder="@yourhandle" required>
-<label for="stage-interest">Stage Interest</label>
-<select id="stage-interest" name="Stage Interest" required>
-<option value="" selected>Select a stage</option>
-<option>The We Outside Stage</option>
-<option>Sound Lynk Music Stage</option>
-<option>New Rhyme Cinema Stage</option>
-<option>Jack On The Block</option>
-<option>Scumbag Season Stage</option>
-<option>Makin It Compound</option>
-<option>House Of Waffles Stage</option>
-<option>Collision Course Concert Series</option>
-<option>Beats And Lyrics Music Showcase</option>
-<option>Hip-Hop Cypher</option>
-<option>Any Stage</option>
-<option>Other</option>
-</select>
-<label for="set-length">Set Length</label>
-<select id="set-length" name="Set Length" required>
-<option value="" selected>Select a set length</option>
-<option>1 Song Set</option>
-<option>2 Songs Set</option>
-<option>3 Songs Set</option>
-<option>Headliner Set</option>
-</select>
+<label for="website">Website</label>
+<input type="url" id="website" name="Website" placeholder="https://..." required>
+<label>Days That You Will Be In Austin</label>
+<div class="days">
+<label><input type="checkbox" name="Days In Austin" value="Wednesday, March 17"> Wednesday, March 17</label>
+<label><input type="checkbox" name="Days In Austin" value="Thursday, March 18"> Thursday, March 18</label>
+<label><input type="checkbox" name="Days In Austin" value="Friday, March 19"> Friday, March 19</label>
+<label><input type="checkbox" name="Days In Austin" value="Saturday, March 20"> Saturday, March 20</label>
+<label><input type="checkbox" name="Days In Austin" value="Sunday, March 21"> Sunday, March 21</label>
+</div>
+<label for="current-song">Current Song / Project</label>
+<input type="text" id="current-song" name="Current Song / Project" required>
 <label for="music-link">Music Link</label>
-<input type="url" id="music-link" name="Music Link" placeholder="https://..." required>
+<input type="url" id="music-link" name="Music Link" placeholder="https://...">
 <label for="message">Message</label>
-<textarea id="message" name="Message" placeholder="Tell us about your sound, your city, and where you have performed."></textarea>
-<button class="btn" type="submit">Submit Registration</button>
+<textarea id="message" name="Message" placeholder="Tell us about your sound, your city, and where you have performed." required></textarea>
+<button class="btn" type="submit">Submit Pre-Registration</button>
 <p class="form-status" id="form-status" role="status"></p>
 </form>
 </div>
-<p style="text-align:center;margin-top:22px;color:var(--muted)">Questions? Email <a href="mailto:info@atxaustintexas.com">info@atxaustintexas.com</a> or DM <a href="https://www.instagram.com/atxaustintexas">@atxaustintexas</a> on Instagram.</p>
+<p style="text-align:center;margin-top:22px;color:var(--muted)">Questions? DM <a href="https://www.instagram.com/atxaustintexas">@atxaustintexas</a> on Instagram.</p>
 </div></section>
 <script>
 document.getElementById('atx-register-form').addEventListener('submit', function (event) {
@@ -82,6 +74,11 @@ document.getElementById('atx-register-form').addEventListener('submit', function
   var form = event.target;
   var status = document.getElementById('form-status');
   var button = form.querySelector('button[type="submit"]');
+  if (!form.querySelector('input[name="Days In Austin"]:checked')) {
+    status.textContent = 'Please select at least one day that you will be in Austin.';
+    status.className = 'form-status error';
+    return;
+  }
   button.disabled = true;
   button.textContent = 'Sending...';
   fetch(form.action, {
@@ -91,25 +88,25 @@ document.getElementById('atx-register-form').addEventListener('submit', function
   }).then(function (response) {
     if (response.ok) {
       form.reset();
-      status.textContent = 'Thank you. Your registration was received. We will be in touch soon.';
+      status.textContent = 'Thank you. Your pre-registration was received. We will be in touch soon.';
       status.className = 'form-status success';
     } else {
-      status.textContent = 'Something went wrong. Please try again or email info@atxaustintexas.com.';
+      status.textContent = 'Something went wrong. Please try again, or DM @atxaustintexas on Instagram.';
       status.className = 'form-status error';
     }
   }).catch(function () {
-    status.textContent = 'Something went wrong. Please try again or email info@atxaustintexas.com.';
+    status.textContent = 'Something went wrong. Please try again, or DM @atxaustintexas on Instagram.';
     status.className = 'form-status error';
   }).finally(function () {
     button.disabled = false;
-    button.textContent = 'Submit Registration';
+    button.textContent = 'Submit Pre-Registration';
   });
 });
 </script>
 <footer><div class="wrap">
 <p class="tagline">ATX Austin Texas</p>
 <p>Built for the next headliners. Independent artists and shows, live in Austin, Texas during SXSW week.</p>
-<p><a href="https://www.instagram.com/atxaustintexas">@atxaustintexas</a> on Instagram &middot; <a href="mailto:info@atxaustintexas.com">info@atxaustintexas.com</a></p>
+<p><a href="https://www.instagram.com/atxaustintexas">@atxaustintexas</a> on Instagram</p>
 <p class="fine">&copy; 2026 ATX Austin Texas. All rights reserved.</p>
 </div></footer>
 </body>
