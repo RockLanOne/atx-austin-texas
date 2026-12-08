@@ -32,7 +32,7 @@
 <p class="lede">Pre-register to perform on an ATX Austin Texas stage during SXSW week, March 2027. Send your details and your current song or project through the form below, and we will be in touch about stage interest and set options.</p>
 </div></header>
 <section><div class="wrap"><div class="formwrap">
-<form id="atx-register-form" action="https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682" method="POST">
+<form id="atx-register-form" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
 <input type="hidden" name="_subject" value="ATX Austin Texas Artist Pre-Registration">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
@@ -106,7 +106,7 @@ document.getElementById('atx-register-form').addEventListener('submit', function
     });
   }
   postTo('https://rocklan-forms.rocklanone.workers.dev/')
-    .catch(function () { return postTo(form.action); })
+    .catch(function (err) { throw err; })
     .then(function (response) {
     if (response.ok) {
       form.reset();

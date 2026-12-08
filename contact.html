@@ -32,7 +32,7 @@
 <p class="lede">Questions about stages, performances, sponsorships, or the March 2027 edition.</p>
 </div></header>
 <section><div class="wrap"><div class="formwrap">
-<form id="atx-contact-form" action="https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682" method="POST">
+<form id="atx-contact-form" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
 <input type="hidden" name="_subject" value="ATX Austin Texas Contact Message">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
@@ -71,7 +71,7 @@ document.getElementById('atx-contact-form').addEventListener('submit', function 
     });
   }
   postTo('https://rocklan-forms.rocklanone.workers.dev/')
-    .catch(function () { return postTo(form.action); })
+    .catch(function (err) { throw err; })
     .then(function (response) {
     if (response.ok) {
       form.reset();
