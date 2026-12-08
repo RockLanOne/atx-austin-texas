@@ -70,6 +70,7 @@
 <input type="url" id="music-link" name="Music Link" placeholder="https://...">
 <label for="message">Message</label>
 <textarea id="message" name="Message" placeholder="Tell us about your sound, your city, and where you have performed." required></textarea>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
 <button class="btn" type="submit">Submit Pre-Registration</button>
 <p class="form-status" id="form-status" role="status"></p>
 </form>
@@ -129,5 +130,6 @@ document.getElementById('atx-register-form').addEventListener('submit', function
 <p>Built for the next headliners. Independent artists and shows, live in Austin, Texas.</p>
 <p class="fine">&copy; 2026 ATX Austin Texas. All rights reserved.</p>
 </div></footer>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>
