@@ -74,3 +74,11 @@ footer p{margin-bottom:8px}
 
 .formwrap .days label{display:flex;gap:10px;align-items:center;font-weight:400;font-size:.95rem;letter-spacing:0;text-transform:none;margin:0 0 10px}
 .formwrap .days input{width:auto;padding:0}
+
+/* Mobile menu button (Powered By pattern) */
+.menu-btn{display:none}
+@media(max-width:760px){
+.menu-btn{display:block;background:none;border:1px solid #555;color:#fff;border-radius:3px;padding:10px 13px;font:inherit;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+nav .navlinks{display:none}
+nav .navlinks.open{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:20px;position:absolute;top:100%;left:0;right:0;background:rgba(11,11,13,.98);border-bottom:1px solid var(--border);padding:24px;z-index:49}
+}

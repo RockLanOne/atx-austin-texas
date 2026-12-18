@@ -26,7 +26,7 @@
 </script>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="./">ATX <span>Austin Texas</span></a><div class="navlinks"><a href="./">Home</a><a href="2026">2026</a><a href="2025">2025</a><a href="2024">2024</a><a href="register">Register</a><a href="contact" class="active">Contact</a></div><a class="nbtn" href="register">Register</a></div></nav>
+<nav><div class="wrap"><a class="brand" href="./">ATX <span>Austin Texas</span></a><div class="navlinks" id="navlinks"><a href="./">Home</a><a href="2026">2026</a><a href="2025">2025</a><a href="2024">2024</a><a href="register">Register</a><a href="contact" class="active">Contact</a></div><button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="navlinks">Menu</button><a class="nbtn" href="register">Register</a></div></nav>
 <header class="hero"><div class="wrap">
 <p class="kicker">ATX Austin Texas</p>
 <h1>Contact Us</h1>
@@ -97,5 +97,8 @@ document.getElementById('atx-contact-form').addEventListener('submit', function 
 <p class="fine">&copy; 2026 ATX Austin Texas. All rights reserved.</p>
 </div></footer>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+(function(){if(window.__rlMenuInit)return;window.__rlMenuInit=true;document.addEventListener('click',function(e){var b=e.target.closest('[data-menu-btn]');if(!b)return;var n=document.getElementById(b.getAttribute('aria-controls'));if(!n)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));n.classList.toggle('open',o);});document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;document.querySelectorAll('[data-menu-btn][aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');var n=document.getElementById(b.getAttribute('aria-controls'));if(n)n.classList.remove('open');});});})();
+</script>
 </body>
 </html>
